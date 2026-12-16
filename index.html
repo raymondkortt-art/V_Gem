@@ -4,6 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
 <title>灰燼畫廊的雙重契約 v3.1｜商業旗艦版</title>
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#090a10">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="灰燼畫廊">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="./icon.png">
 <style>
 :root{
   --bg:#090a10;
@@ -696,6 +705,12 @@ function refreshTitleMenu(){
 }
 document.getElementById("bg-layer").style.backgroundImage = `url('${ASSETS.bg.auction_hall}')`;
 refreshTitleMenu();
+
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.protocol === "http:")) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  });
+}
 </script>
 </body>
 </html>
