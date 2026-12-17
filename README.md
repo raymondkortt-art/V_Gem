@@ -1,20 +1,11 @@
-# 《灰燼畫廊的雙重契約》 (*The Dual Contract of Ashen Gallery*)
+# 《灰燼畫廊的雙重契約》 (*The Dual Contract of Ashen Gallery*) — v6.2
 
-一款為手機直向操作打造的日系輕小說×視覺小說（Galgame）PWA WebApp。
+Mobile-first Japanese interactive visual novel (Galgame) PWA in Traditional Chinese (繁體中文).
 
-- **立即遊玩（GitHub Pages PWA）**：https://raymondkortt-art.github.io/V_Gem/
-- **最新版本**：`v6.1`（Practical VN Expansion — Ch.0–Ch.4 實戰化視覺小說升級）
-- **核心規模**：`917` 劇情節點 / `63,029` 字繁體中文劇本（`100%` 可達、零死胡同、`node --check` 通過）
-- **輕量化分離資產架構**：`index.html` 僅 `434.6 KB` + `116` 張外掛 `.webp` 美術資產（`assets/{bg,cg,sp}/`），支援預載與 Network-First PWA 快取（`ashen-gallery-v6.1-pwa`）。
-
-## v6.1 更新亮點（Ch.2–Ch.4 實戰化視覺小說擴充）
-延續 v6.0 序章冷開場與第一章頭腦戰節奏，以 1–3 行短句、高頻表情切換、SFX/震動與心理攻防選項強化中段高潮：
-1. **第二章《主拍賣廳修羅場・香水的三秒心理博弈》**：冰華與柚葉同時逼近的三秒氣味／早安拿鐵修羅場與三路反制選項。
-2. **第三章《地下三樓金庫・十五秒雙線聲東擊西作戰》**：十五秒警報倒數下，以銀托盤摩斯暗號配合通風管內的柚葉，並對冰華發動三路聲東擊西誘敵。
-3. **第四章《三十公分暗室・心跳聲與手電筒極限讀秒》**：五十公分手電筒掃射、貼耳低語威脅與捕捉冰華遲疑破綻的三路極限口頭虛晃。
-
-## 視覺與內容規格
-- **23 張** `9:16` 高質感場景背景
-- **39 張** 畫廊收藏（8 張動作／高潮 SSR CG、15 張劇情 SSR CG、7 張禁忌遺物特寫、4 張結局 CG、2 張沖繩泳裝番外 CG、3 張 `16:9` 官方角色設定集）
-- **54 張** 統一等高透明去背 `.webp` 角色立繪（雙女主各 6 套服裝 × 4 表情 + 4 位配角立繪）
-- **4 條主線結局**（冰華線、柚葉線、隱藏雙重契約線、普通結局）+ **2 篇可遊玩沖繩泳裝番外篇**
+- **Live PWA**: https://raymondkortt-art.github.io/V_Gem/
+- **Version**: v6.2 Practical Visual Novel Complete Edition (Ch.0–Ch.7 Full High-Tempo Upgrade)
+- **Scale**: 940 interactive nodes / 64,189 characters / 100% reachable (DP verified)
+- **Assets**: 116 split `.webp` assets (23 BGs, 39 Gallery CGs & Setting Sheets, 54 Character Sprites across 6 outfits per heroine + NPCs)
+- **Synced Markdown Docs**:
+  - [`docs/SETTING_BIBLE.md`](docs/SETTING_BIBLE.md) — Worldview, characters, 6-outfit wardrobes, endings & route thresholds
+  - [`docs/MANUSCRIPT_V6_2.md`](docs/MANUSCRIPT_V6_2.md) — Complete auto-synced v6.2 dialogue & branching manuscript (all 940 nodes)
