@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ashen-gallery-v6.0-pwa';
+const CACHE_NAME = 'ashen-gallery-v6.1-pwa';
 const CORE = [
   './',
   './index.html',
