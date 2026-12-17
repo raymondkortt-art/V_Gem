@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ashen-gallery-v4.2-pwa';
+const CACHE_NAME = 'ashen-gallery-v4.3-pwa';
 const ASSETS = [
   './',
   './index.html',
